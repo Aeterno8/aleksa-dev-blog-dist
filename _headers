@@ -4,4 +4,5 @@
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-+D9GGkRIkY9NuQvH6p7dSckf5ybtfVbvMEV13nOlngc='; style-src 'self'; img-src 'self' data: https:; font-src 'self'; frame-ancestors 'none'
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-+D9GGkRIkY9NuQvH6p7dSckf5ybtfVbvMEV13nOlngc=' 'sha256-CH/8lE9M0FFgt5wDW+Oo9bXBLUHgELseappdQUxGfwM=' https://static.cloudflareinsights.com; style-src 'self' 'sha256-+OsIn6RhyCZCUkkvtHxFtP0kU3CGdGeLjDd9Fzqdl3o='; img-src 'self' data: https:; font-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
